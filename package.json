@@ -1,0 +1,23 @@
+{
+  "name": "vibes-channel-bot",
+  "version": "1.0.0",
+  "description": "Production-ready Discord bot that renames channels based on time schedules",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "keywords": ["discord", "bot", "scheduler", "channel-rename"],
+  "author": "VibesChannel",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^9.6.0",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5",
+    "luxon": "^3.5.0",
+    "winston": "^3.13.0",
+    "winston-daily-rotate-file": "^5.0.0"
+  }
+}
